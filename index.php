@@ -7,7 +7,7 @@
 <style>
     #preloader {
         position: fixed; top: 0; left: 0; width: 100%; height: 100vh;
-        background: radial-gradient(circle, #2a2a2a, #111); z-index: 9999;
+        background: radial-gradient(circle, #2a2a2a, #be8484ff); z-index: 9999;
         display: flex; justify-content: center; align-items: center; flex-direction: column;
         color: white; overflow: hidden; transition: opacity 1s ease;
     }
@@ -40,11 +40,7 @@
         display: inline-block; opacity: 0; transform: translateY(30px);
         animation: sacred-reveal 1s forwards;
     }
-    .light-ray {
-        position: absolute; bottom: 50%; left: 50%; width: 4px; height: 150%;
-        background: linear-gradient(to top, rgba(255, 215, 0, 0), rgba(255, 215, 0, 0.4));
-        transform-origin: bottom; animation: radiate 30s linear infinite; z-index: -1;
-    }
+  
     
     @keyframes sacred-reveal { to { opacity: 1; transform: translateY(0); } }
     @keyframes sparkle {

@@ -30,6 +30,10 @@ $categories = $pdo->query("SELECT * FROM categories")->fetchAll();
         <label>Gambar Utama (Thumbnail):</label><br>
         <input type="file" name="image" required>
     </div>
+    <div style="margin-bottom: 1rem;">
+    <label>Galeri Foto (Bisa pilih lebih dari satu gambar):</label><br>
+    <input type="file" name="gallery_images[]" multiple>
+</div>
     <button type="submit" style="padding: 10px 20px;">Simpan Berita</button>
 </form>
 
